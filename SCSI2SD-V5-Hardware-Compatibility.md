@@ -1,4 +1,3 @@
-# SCSI2SD V5 Compatibility
  ## Computer systems
 
 **Generally, all variants of SCSI2SD V5 are compatible with _ANY_ device that has a SCSI interface. If you do not see your device listed below, it does not mean a SCSI2SD won't work with it, it simply indicates that nobody has reported it as working.**
